@@ -13,10 +13,10 @@ name: Dominick Aron Choate
 # The type field is used to place you under the correct subheading. It may be of
 # the following values: researcher, postdoc, visiting_scholar, graduate,
 # undergraduate, or other.
-type: raduate
+type: graduate
 # Bio-tags: the following describe the person's role in the research.
-institution: East Central University
-title: Undergraduate Researcher from OK-LSAMP
+institution: Oklahoma State University
+title: MS Student (previously Undergraduate Researcher from OK-LSAMP)
 # Optional tag to change the display order in relation to other professors
 # To sort by universities chang this on each person to match their
 # institution as such, with each n being any number from 00-99.
