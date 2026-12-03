@@ -1,5 +1,5 @@
 ---
-title: DigiCARES Collaborators Earn Third-Place Best Paper Award at IEEE SmartGridComm 2026
+title: DigiCARES Researchers Earn Third-Place Best Paper Award at IEEE SmartGridComm 2026
 date: 2026-12-03
 more: https://arxiv.org/abs/2605.00681
 ---
