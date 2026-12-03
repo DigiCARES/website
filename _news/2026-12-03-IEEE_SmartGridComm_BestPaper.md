@@ -1,7 +1,7 @@
 ---
 title: DigiCARES Collaborators Earn Third-Place Best Paper Award at IEEE SmartGridComm 2026
 date: 2026-12-03
-more: 
+more: https://arxiv.org/abs/2605.00681
 ---
 A research team from Oklahoma State University, New Mexico State University, and the University of California, Berkeley, received the Best Paper Award (3rd Place) at IEEE SmartGridComm 2026 in College Station, Texas. Their paper, “Deployment-Efficient Short-Term Load Forecasting in AI Data Centers via Sequence-to-Point Knowledge Distillation,” addresses a growing challenge for grid operators: anticipating rapid changes in electricity demand from AI data centers.
 
